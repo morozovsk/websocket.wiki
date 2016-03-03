@@ -60,7 +60,7 @@ execute command: `php sample.php start`
     'pid' => 'pid-file',
     'websocket' => 'socket that will handle websocket-connections',
     //'eventDriver' => ''
-        //socket_select (default, not need install, can maximum 2000 connections) - http://php.net/manual/en/function.socket-select.php
+        //socket_select (default, not need install, can handle maximum 2000 connections) - http://php.net/manual/en/function.socket-select.php
         //pecl/event (need install) - https://pecl.php.net/package/event
         //pecl/libevent (need install) - https://pecl.php.net/package/libevent
     //'localsocket' => 'socket for handle local-connections (without websocket-protocol)'
