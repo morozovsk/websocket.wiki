@@ -64,5 +64,5 @@ execute command: `php sample.php start`
         //pecl/event (need install) - https://pecl.php.net/package/event
         //pecl/libevent (need install) - https://pecl.php.net/package/libevent
     //'localsocket' => 'socket for handle local-connections (without websocket-protocol)'
-    //'master' => 'for connect to other opened local socket'
+    //'master' => 'for connect to other local socket (without websocket-protocol)'
 );</pre>
