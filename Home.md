@@ -59,7 +59,7 @@ execute command: `php sample.php start`
     'class' => 'class that will handle connections',
     'pid' => 'pid-file',
     'websocket' => 'socket that will handle websocket-connections',
-    //'eventDriver' => ''
+    //'eventDriver' => 'handler type'
         //socket_select (default, not need install, can handle maximum 2000 connections) - http://php.net/manual/en/function.socket-select.php
         //pecl/event (need install) - https://pecl.php.net/package/event
         //pecl/libevent (need install) - https://pecl.php.net/package/libevent
