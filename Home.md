@@ -39,10 +39,6 @@ class ChatWebsocketDaemonHandler extends \morozovsk\websocket\Daemon
     protected function onMessage($connectionId, $data, $type) {
         //call when new message from existing client
 
-        if (!strlen($data)) {
-            return;
-        }
-
         $message = "user #{$connectionId}: $data";
 
         //send message to all client
