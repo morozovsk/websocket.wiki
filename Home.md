@@ -69,5 +69,5 @@ command: pecl install event
 add "extension=event.so" to php.ini</pre>
 
 ##### test
-command: php Test.php start {websocket} {connections - from 1 to 1000} {workers - from 1 to 1000}
-example for open 10000 connections: php Test.php start tcp://127.0.0.1:8001 1000 10
+<pre>command: php Test.php start {websocket} {connections - from 1 to 1000} {workers - from 1 to 1000}
+example for open 10000 connections: php Test.php start tcp://127.0.0.1:8001 1000 10</pre>
