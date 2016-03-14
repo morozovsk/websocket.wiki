@@ -64,6 +64,6 @@ execute command: `php sample.php start`
 );</pre>
 
 ##### pecl/event
-needed packages: php-pear libevent-2.0-5 libevent-dev libssl-dev pkg-config
+<pre>needed packages: php-pear libevent-2.0-5 libevent-dev libssl-dev pkg-config
 command: pecl install event
-add "extension=event.so" to php.ini
+add "extension=event.so" to php.ini</pre>
