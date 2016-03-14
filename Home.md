@@ -62,3 +62,8 @@ execute command: `php sample.php start`
     //'localsocket' => 'socket for handle local-connections (without websocket-protocol)'
     //'master' => 'for connect to other local socket (without websocket-protocol)'
 );</pre>
+
+##### pecl/event
+needed packages: php-pear libevent-2.0-5 libevent-dev libssl-dev pkg-config
+command: pecl install event
+add "extension=event.so" to php.ini
