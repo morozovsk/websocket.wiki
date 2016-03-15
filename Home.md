@@ -72,5 +72,4 @@ add "extension=event.so" to php.ini</pre>
 <pre>command: php Test.php start {websocket} {connections >= 1} {workers >= 1}
 examples for open 10000 connections:
 php Test.php start tcp://127.0.0.1:8001 10000 1
-php Test.php start tcp://127.0.0.1:8001 1000 10
-</pre>
+php Test.php start tcp://127.0.0.1:8001 1000 10</pre>
