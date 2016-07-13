@@ -1,3 +1,5 @@
+**websocket** is used for generale use, **localsocket** and **master** are used for advanced use.
+
 "**websocket**" creates server socket support **websocket** protocol.<br>
 "**localsocket**" creates server socket with **telnet** protocol.<br>
 "**master**" connects to "localsocket" with **telnet** protocol.
