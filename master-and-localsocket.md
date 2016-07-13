@@ -1,20 +1,27 @@
-"websocket" creates server socket support websocket protocol.
-"localsocket" creates server socket with telnet protocol.
-"master" connects to "localsocket" with telnet protocol.
+"**websocket**" creates server socket support **websocket** protocol.<br>
+"**localsocket**" creates server socket with **telnet** protocol.<br>
+"**master**" connects to "localsocket" with **telnet** protocol.
 
-Examples:
-1) master-worker https://github.com/morozovsk/websocket-examples/tree/master/chat2
-master.php create server socket with telnet protocol on port "localsocket"
-worker.php create server socket with websocket protocol on port "websocket", also it connects to socket "master"
-i.e master.php:localsocket = worker.php:master
+**telnet** is used for a simple internal communication between scripts
 
-worker.php receives data from websocket-clients and sends data to the master. Master forwards data to other workers. Other workers forwarded data to websoket-client.
+### Examples:
 
-2) websocket-database
-websocket.php create server socket with websocket protocol on port "websocket", also it creates server socket with telnet protocol on port "localsocket"
-database.php connects to socket "master"
-i.e websocket.php:localsocket = database.php:master
+1) **master-worker** https://github.com/morozovsk/websocket-examples/tree/master/chat2<br>
+master.php create server socket with telnet protocol on port "**localsocket**"<br>
+worker.php create server socket with websocket protocol on port "**websocket**", also it connects to socket "**master**"
 
-websocket.php receives data from websocket-clients and sends data to the "localsocket". 
-database.php reads asynchronously from "master" data, does synchronously query to database and sends asynchronously result from database to "master".
-websocket.php reads asynchronously from "master" data and sends to websoket-clients.
+i.e master.php:**localsocket** = worker.php:**master**
+
+worker.php receives data from "**websocket**" and sends data to the "**master**".<br>
+master.php receives data from "**localsocket**" and forwards data to other workers.<br>
+worker.php other workers receives data from "**master**" and forwards data to "**websocket**".
+
+2) **websocket-database**<br>
+websocket.php create server socket with websocket protocol on port "**websocket**", also it creates server socket with telnet protocol on port "**localsocket**"<br>
+database.php connects to socket "**master**"
+
+i.e websocket.php:**localsocket** = database.php:**master**
+
+websocket.php receives data from websocket-clients and sends data to the "**localsocket**". <br>
+database.php reads asynchronously from "**master**" data, does synchronously query to database and sends asynchronously result from database to "**master**".<br>
+websocket.php reads asynchronously from "**master**" data and sends to "**websocket**".
