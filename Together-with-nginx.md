@@ -18,3 +18,7 @@ nginx config example:
             proxy_read_timeout 3600s; #increase timeout to 1 hour
         }
     }
+
+js example for connect to nginx:
+
+    var ws = new WebSocket('ws://example.com/websocket');//var ws = new WebSocket('wss://example.com/websocket');
