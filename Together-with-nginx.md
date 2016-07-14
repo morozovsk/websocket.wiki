@@ -9,7 +9,7 @@ nginx config example:
 
         server_name example.com;
     
-        location / {
+        location /websocket {
             #limit_conn perip 5; #set limit to 5 connection from 1 ip
             proxy_pass http://127.0.0.1:8000;
             proxy_http_version 1.1;
